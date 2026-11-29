@@ -12,6 +12,7 @@ Colors:
     #c7d3d8 (powder blue)
 */
 
+/* ========================== Header =========================== */
 nav{
     display:flex;
     height: 150px;
@@ -39,7 +40,6 @@ body{
     background-color: #c7d3d8;
 } 
 
-
 /* ========================== index =========================== */
 .services{
     display:flex;
@@ -57,23 +57,83 @@ body{
     width:250px;
 }
 
-
 /* ======================= Stitchery ========================== */
 .collections{
     display:grid;
     grid-template-columns: 1fr 1fr 1fr 1fr;
-    justify-items: center;
-    gap:10%;
-    
+    /* justify-items: center; */
+    gap:5%;
+    margin: 30px;
+}
+
+.stitchery_image{
+    width:250px;
+    height:auto;
 }
 
 #fireworks_card, #western_card, #outdoors_card, #custom_card{
     background-color:#e55936;
     width:100%;
+    border:10px solid black;
     border-radius:50px;
     align-content:center;
     justify-items: center;
+    height:500px;
+    position:relative;
 }
+
+.materials{
+    margin: 10% 25% 5%;
+}
+
+#materials_container{
+    position: relative;
+
+}
+
+/* ===================== Pressed Petals ======================== */
+.latest_creations_container{
+    position: relative;
+}
+
+.floral_flex{
+    display:flex;
+    width:100%;
+    height:100px;
+    justify-content: space-evenly;
+    
+}
+
+.floral_flex img{
+    border-radius: 25px 25px 0 0;
+    border:3px solid black;
+}
+
+.slide_container{
+    display:grid;
+    grid-template-columns: 1fr 1fr;
+    height:auto;
+    justify-items: center;
+    align-items: center;
+    border-top:3px solid black;
+}
+
+.slide_container img{
+    width:100%; 
+} 
+
+
+.text_container{
+    height:100%;
+    width:100%;
+    background-color:gold;
+    justify-items: center;
+    align-content: center;
+    position: relative;
+}
+
+/* =========================Footer============================ */
+
 
 .dot{
     width:15px;
@@ -83,24 +143,45 @@ body{
     display:inline-block;
     cursor:pointer;
     margin:25px 2px;
+    bottom: 10%;
 }
 
 .dot:hover, .active{
-    background-color: lightgrey;
+    background-color: grey;
+}
+
+.prev, .next{
+    /* left:0px; */
+    top:40%;
+    position:absolute;
+    font-size:25px;
+    margin:0 5px;
+}
+
+.next{
+    right:0px;
 }
 
 .prev:hover, .next:hover{
     cursor:pointer;
     background-color: grey;
+    
 }
 
 footer{
     background-color: #f8ebdd;
     justify-items: center;
     align-content: center;
-    height:150px;
+    height:200px;
 }
 
 footer h1,h3{
     margin-bottom:10px;
+}
+
+.socials img{
+    width:40px;
+    height:40px;
+    border-radius:10px;
+    margin:5px;
 }
