@@ -18,7 +18,7 @@ nav{
     height: 150px;
     justify-content: space-around;
     align-items: center;
-    background-color: #f8ebdd;
+    background-color: #c7d3d8;
 }
 
 nav a{
@@ -37,7 +37,8 @@ nav a:hover{
 }
 
 body{
-    background-color: #c7d3d8;
+    background-color: #f8ebdd;
+    background-image: url(images/floral_background.jpg)
 } 
 
 /* ========================== index =========================== */
@@ -56,6 +57,43 @@ body{
     height:350px;
     width:250px;
 }
+
+#about_me{
+    position:relative;
+    margin:75px 0;
+}
+
+.about_me_container{
+    display:grid;
+    grid-template-columns: 1fr 1fr;
+    align-items:center;
+    justify-items: center;
+}
+
+.about_me_slide img{
+    width:600px;
+    border: 10px solid black;
+    border-radius: 20px;
+}
+
+.about_me_text{
+    text-align:center;
+    margin:0 20%;
+    background-color: #c7d3d8;
+    border: 10px solid black;
+    border-radius: 15px;
+    padding: 15px 30px;
+    height:500px;
+}
+
+.about_me_text h1{
+    margin:10px 0;
+}
+
+.about_me_text p{
+    margin-top:15px;
+}
+
 
 /* ======================= Stitchery ========================== */
 .collections{
@@ -169,7 +207,7 @@ body{
 }
 
 footer{
-    background-color: #f8ebdd;
+    background-color: #c7d3d8;
     justify-items: center;
     align-content: center;
     height:200px;
