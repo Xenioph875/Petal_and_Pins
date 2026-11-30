@@ -2,6 +2,9 @@
     margin:0;
 }
 
+@import url('https://fonts.googleapis.com/css2?family=Pinyon+Script&display=swap');
+/* font: "Pinyon Script" */
+
 /* 
 Colors:
     #e55936 (salmonish red)
@@ -42,25 +45,77 @@ body{
 } 
 
 /* ========================== index =========================== */
+#service_title{
+    margin:50px 0; 
+    text-align: center; 
+    font-family: 'Brush Script MT';
+    font-size: 4em;
+    text-decoration: underline;
+}
+
 .services{
     display:flex;
     justify-content:space-around;
-    gap:50px;
+    margin:0 5%;
 }
 
 .sewing, .flowers, .other{
-    background-color: #e55936;
-    border:5px solid black;
+    background-color: #f8ebdd;
+    position:relative;
+    border:7px solid gold;
     border-radius: 200px 200px 0 0;
     text-align: center;
     align-content: center;
-    height:350px;
-    width:250px;
+    height:450px;
+    width:350px;
+}
+
+.sewing img, .flowers img, .other img{
+    width:350px;
+    height: 450px;
+    border-radius: 200px 200px 0 0;
+    display: block;
+}
+
+.sewing h3, .flowers h3, .other h3{
+    margin-top: 20px;
+    font-size: 2em;
+    font-family: 'Pinyon Script', "Brush Script MT";
+}
+
+.overlay{
+    position: absolute;
+    border-radius: 200px 200px 0 0;
+    top: 0;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    height: 100%;
+    width: 100%;
+    opacity: 0;
+    /* transition: .5s ease; */
+    background-color: #f8ebdd;
+}
+
+.overlay_text{
+    color: black;
+    font-size: 20px;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    -webkit-transform: translate(-50%, -50%);
+    -ms-transform: translate(-50%, -50%);
+    transform: translate(-50%, -50%);
+    text-align: center;
+}
+
+.sewing:hover .overlay, .flowers:hover .overlay, .other:hover .overlay{
+    opacity: .8;
 }
 
 #about_me{
     position:relative;
-    margin:75px 0;
+    margin:10% 0;
 }
 
 .about_me_container{
@@ -84,6 +139,20 @@ body{
     border-radius: 15px;
     padding: 15px 30px;
     height:500px;
+    font-size: 20px;
+}
+
+.about_me_text h1{
+    font-family:'Pinyon Script', 'Brush Script MT';
+    text-decoration: underline;
+}
+
+#our_story_text{
+    font-size:16px;
+}
+
+#purpose_text{
+    font-size:24px;
 }
 
 .about_me_text h1{
@@ -98,30 +167,47 @@ body{
 /* ======================= Stitchery ========================== */
 .collections{
     display:grid;
-    grid-template-columns: 1fr 1fr 1fr 1fr;
+    grid-template-columns: 1fr 1fr ;
     /* justify-items: center; */
-    gap:5%;
-    margin: 30px;
+    gap:15%;
+    margin:5%;
+    height: fit-content;
+}
+
+#collection_header{
+    margin-top: 50px;
+    text-align: center;
+    font-size: 5em;
+    font-family: 'Pinyon Script', 'Brush Script MT';
+    text-decoration: underline;
 }
 
 .stitchery_image{
-    width:250px;
+    width:400px;
     height:auto;
 }
 
 #fireworks_card, #western_card, #outdoors_card, #custom_card{
-    background-color:#e55936;
-    width:100%;
-    border:10px solid black;
+    background-color:#f8ebdd;
+    /* width:100%; */
+    border:10px solid #b4b9a5;
     border-radius:50px;
+    position:relative;
     align-content:center;
     justify-items: center;
-    height:500px;
-    position:relative;
+    height:750px;
 }
 
 .materials{
-    margin: 10% 25% 5%;
+    margin: 15% 37.5% 3%;
+}
+
+/* .materials_container h1{
+    float:inline-end;
+} */
+
+.materials img{
+    max-height: 600px;
 }
 
 #materials_container{
@@ -137,14 +223,16 @@ body{
 .floral_flex{
     display:flex;
     width:100%;
-    height:100px;
+    height:400px;
     justify-content: space-evenly;
     
 }
 
 .floral_flex img{
-    border-radius: 25px 25px 0 0;
-    border:3px solid black;
+    border-radius: 200px 200px 0 0;
+    width: 350px;
+    height: auto;
+    border:5px solid gold;
 }
 
 .slide_container{
@@ -164,7 +252,7 @@ body{
 .text_container{
     height:100%;
     width:100%;
-    background-color:gold;
+    background-color:#c7d3d8;
     justify-items: center;
     align-content: center;
     position: relative;
@@ -188,7 +276,7 @@ body{
     background-color: grey;
 }
 
-.prev, .next{
+.prev, .next, .prev_patch, .next_patch{
     /* left:0px; */
     top:40%;
     position:absolute;
@@ -196,11 +284,19 @@ body{
     margin:0 5px;
 }
 
+.prev_patch{
+    left:35%;
+}
+
+.next_patch{
+    right:35%;
+}
+
 .next{
     right:0px;
 }
 
-.prev:hover, .next:hover{
+.prev:hover, .next:hover, .prev_patch:hover, .next_patch:hover{
     cursor:pointer;
     background-color: grey;
     
