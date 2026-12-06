@@ -26,11 +26,11 @@
                 <div class="floral_slides">
                     <div class="floral_flex">
                         <img src="images/sunflower_box.jpg" alt="bouquet">
-                        <img alt="bouquet">
+                        <img src="images/flower_box_small.jpg" alt="bouquet">
                         <img alt="bouquet">
                     </div>
                 </div>
-                <div class="floral_slides">
+                <!-- <div class="floral_slides">
                     <div class="floral_flex">
                         <img alt="roses">
                         <img alt="roses">
@@ -43,25 +43,43 @@
                         <img alt="flowers">
                         <img alt="flowers">
                     </div>
-                </div>
-                <a class="prev" onclick="moveSlides(-1, 0)">&#10094;</a>
-                <a class="next" onclick="moveSlides(1, 0)">&#10095;</a>
+                </div> -->
+                <a class="prev" onclick="moveSlides(-1, 4)">&#10094;</a>
+                <a class="next" onclick="moveSlides(1, 4)">&#10095;</a>
                 <div style="text-align:center">
-                    <span class="dot" onclick="currentSlide(1, 0)"></span>
-                    <span class="dot" onclick="currentSlide(2, 0)"></span>
-                    <span class="dot" onclick="currentSlide(2, 0)"></span>
+                    <span class="dot" onclick="currentSlide(1, 4)"></span>
+                    <span class="dot" onclick="currentSlide(2, 4)"></span>
+                    <span class="dot" onclick="currentSlide(2, 4)"></span>
                 </div>
             </div>
         </div>
         <div class="image_banners">
             <div class="slide_container">
                 <img src="images/dt_flower_frames.jpg" alt="pretty fwower">
-                <div class="text_container">
+                <div class="text_container" id="text1">
                     <div class="slide1">
                         <h1>Title1</h1>
                         <p>lots of words about flowers</p>
                     </div>
                     <div class="slide1">
+                        <h1>Price</h1>
+                        <p>lots of words about the price of flowers</p>
+                    </div>
+                    <a class="prev" onclick="moveSlides(-1, 0)">&#10094;</a>
+                    <a class="next" onclick="moveSlides(1, 0)">&#10095;</a>
+                    <div style="text-align:center">
+                        <span class="dot" onclick="currentSlide(1, 0)"></span>
+                        <span class="dot" onclick="currentSlide(2, 0)"></span>
+                    </div>
+                </div>
+            </div>
+            <div class="slide_container">
+                <div class="text_container" id="text2">
+                    <div class="slide2">
+                        <h1>Title2</h1>
+                        <p>lots of words about flowers</p>
+                    </div>
+                    <div class="slide2">
                         <h1>Price</h1>
                         <p>lots of words about the price of flowers</p>
                     </div>
@@ -72,14 +90,16 @@
                         <span class="dot" onclick="currentSlide(2, 1)"></span>
                     </div>
                 </div>
+                <img src="images/flower_box_pink_bow.jpg" alt="prettier fwower">
             </div>
             <div class="slide_container">
-                <div class="text_container">
-                    <div class="slide2">
-                        <h1>Title2</h1>
+                <img src="images/dt_flower.jpg" alt="pretty fwower">
+                <div class="text_container" id="text3">
+                    <div class="slide3">
+                        <h1>Title3</h1>
                         <p>lots of words about flowers</p>
                     </div>
-                    <div class="slide2">
+                    <div class="slide3">
                         <h1>Price</h1>
                         <p>lots of words about the price of flowers</p>
                     </div>
@@ -90,16 +110,14 @@
                         <span class="dot" onclick="currentSlide(2, 2)"></span>
                     </div>
                 </div>
-                <img src="images/flower_box_pink_bow.jpg" alt="prettier fwower">
             </div>
             <div class="slide_container">
-                <img src="images/dt_flower.jpg" alt="pretty fwower">
-                <div class="text_container">
-                    <div class="slide3">
-                        <h1>Title3</h1>
+                <div class="text_container" id="text4">
+                    <div class="slide4">
+                        <h1>Title4</h1>
                         <p>lots of words about flowers</p>
                     </div>
-                    <div class="slide3">
+                    <div class="slide4">
                         <h1>Price</h1>
                         <p>lots of words about the price of flowers</p>
                     </div>
@@ -110,31 +128,13 @@
                         <span class="dot" onclick="currentSlide(2, 3)"></span>
                     </div>
                 </div>
-            </div>
-            <div class="slide_container">
-                <div class="text_container">
-                    <div class="slide4">
-                        <h1>Title4</h1>
-                        <p>lots of words about flowers</p>
-                    </div>
-                    <div class="slide4">
-                        <h1>Price</h1>
-                        <p>lots of words about the price of flowers</p>
-                    </div>
-                    <a class="prev" onclick="moveSlides(-1, 4)">&#10094;</a>
-                    <a class="next" onclick="moveSlides(1, 4)">&#10095;</a>
-                    <div style="text-align:center">
-                        <span class="dot" onclick="currentSlide(1, 4)"></span>
-                        <span class="dot" onclick="currentSlide(2, 4)"></span>
-                    </div>
-                </div>
-                <img src="images/flower_box_small.jpg" alt="pretty fwower">
+                <img src="images/flower_clips.jpg" alt="pretty fwower">
             </div>
         </div>
     </main>
     <script>
         let slideIndex = [1, 1, 1, 1, 1];
-        let slideId = ["floral_slides", "slide1", "slide2", "slide3", "slide4"]
+        let slideId = ["slide1", "slide2", "slide3", "slide4", "floral_slides"]
 
         showSlides(1, 0);
         showSlides(1, 1);

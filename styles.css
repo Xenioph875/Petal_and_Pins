@@ -1,9 +1,9 @@
+@import url('https://fonts.googleapis.com/css2?family=Pinyon+Script&display=swap');
+/* font: "Pinyon Script" */
 *{
     margin:0;
 }
 
-@import url('https://fonts.googleapis.com/css2?family=Pinyon+Script&display=swap');
-/* font: "Pinyon Script" */
 
 /* 
 Colors:
@@ -25,8 +25,10 @@ nav{
 }
 
 nav a{
-    font-size:2em;
+    font-size:3em;
     text-decoration: none;
+    font-family: 'Pinyon Script', 'Brush Script MT';
+    font-weight: 575;
     color:black;
 }
 
@@ -44,11 +46,18 @@ body{
     background-image: url(images/floral_background.jpg)
 } 
 
+h1{
+    font-size: 3em;
+    text-align: center;
+    font-family: "Pinyon Script", "Brush Script MT";
+    text-decoration: underline;
+}
+
 /* ========================== index =========================== */
 #service_title{
     margin:50px 0; 
     text-align: center; 
-    font-family: 'Brush Script MT';
+    font-family: 'Pinyon Script', 'Brush Script MT';
     font-size: 4em;
     text-decoration: underline;
 }
@@ -142,13 +151,8 @@ body{
     font-size: 20px;
 }
 
-.about_me_text h1{
-    font-family:'Pinyon Script', 'Brush Script MT';
-    text-decoration: underline;
-}
-
 #our_story_text{
-    font-size:16px;
+    font-size:15px;
 }
 
 #purpose_text{
@@ -220,6 +224,14 @@ body{
     position: relative;
 }
 
+#latest_creation h1{
+    text-align: center;
+    margin: 25px 0;
+    font-family: "Pinyon Script", "Brush Script MT";
+    font-size: 3em;
+    text-decoration: underline;
+}
+
 .floral_flex{
     display:flex;
     width:100%;
@@ -248,7 +260,6 @@ body{
     width:100%; 
 } 
 
-
 .text_container{
     height:100%;
     width:100%;
@@ -256,6 +267,14 @@ body{
     justify-items: center;
     align-content: center;
     position: relative;
+}
+
+#text1, #text3{
+    background-color: #b4b9a5;
+}
+
+#text2, #text4{
+    background-color: #e55936;
 }
 
 /* =========================Footer============================ */
