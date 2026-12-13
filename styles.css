@@ -4,6 +4,13 @@
     margin:0;
 }
 
+/* TODO:
+    -finish filling in images
+    -finish media query
+    -put in descriptions, sizes, prices, etc
+    -link the socials
+    -adjust the dots for the latest creation so its closer together
+ */
 
 /* 
 Colors:
@@ -22,6 +29,10 @@ nav{
     justify-content: space-around;
     align-items: center;
     background-color: #c7d3d8;
+    position:fixed;
+    width:100%;
+    z-index:1000;
+    border-bottom: 3px solid black;
 }
 
 nav a{
@@ -34,6 +45,10 @@ nav a{
 
 nav a:hover{
     color:rgb(197, 168, 0);
+}
+
+nav img{
+    height:150px;
 }
 
 .hero-image img{
@@ -51,6 +66,10 @@ h1{
     text-align: center;
     font-family: "Pinyon Script", "Brush Script MT";
     text-decoration: underline;
+}
+
+.hero-image{
+    padding-top:150px;
 }
 
 /* ========================== index =========================== */
@@ -128,27 +147,27 @@ h1{
 }
 
 .about_me_container{
-    display:grid;
-    grid-template-columns: 1fr 1fr;
+    display:flex;
     align-items:center;
-    justify-items: center;
+    justify-items:center;
 }
 
 .about_me_slide img{
     width:600px;
-    border: 10px solid black;
+    margin:0 10%;
+    border: 7px solid black;
     border-radius: 20px;
 }
 
 .about_me_text{
     text-align:center;
-    margin:0 20%;
+    margin:0 10%;
     background-color: #c7d3d8;
-    border: 10px solid black;
+    border: 7px solid black;
     border-radius: 15px;
     padding: 15px 30px;
     height:500px;
-    font-size: 20px;
+    font-size: 18px;
 }
 
 #our_story_text{
@@ -173,8 +192,9 @@ h1{
     display:grid;
     grid-template-columns: 1fr 1fr ;
     /* justify-items: center; */
-    gap:15%;
+    /* gap:15%; */
     margin:5%;
+    margin-top:0;
     height: fit-content;
 }
 
@@ -191,7 +211,7 @@ h1{
     height:auto;
 }
 
-#fireworks_card, #western_card, #outdoors_card, #custom_card{
+.cards{
     background-color:#f8ebdd;
     /* width:100%; */
     border:10px solid #b4b9a5;
@@ -200,18 +220,35 @@ h1{
     align-content:center;
     justify-items: center;
     height:750px;
+    margin:10%;
 }
 
-.materials{
-    margin: 15% 37.5% 3%;
+.cards h1{
+    position: absolute;
+    top:10px;
 }
 
-/* .materials_container h1{
+.stitchery_card_text{
+    position: absolute;
+    bottom:75px;
+    font-size: 1.5em;
+}
+
+/* .materials{
+}
+
+.materials_container h1{
     float:inline-end;
 } */
 
 .materials img{
-    max-height: 600px;
+    max-height: 800px;
+    border: 10px solid #b4b9a5;
+    border-radius: 50px;
+    margin-top:20px;
+    margin-left:auto;
+    margin-right:auto;
+    display: block;
 }
 
 #materials_container{
@@ -222,6 +259,7 @@ h1{
 /* ===================== Pressed Petals ======================== */
 .latest_creations_container{
     position: relative;
+    margin-bottom: 50px;
 }
 
 #latest_creation h1{
@@ -235,7 +273,7 @@ h1{
 .floral_flex{
     display:flex;
     width:100%;
-    height:400px;
+    /* height:400px; */
     justify-content: space-evenly;
     
 }
@@ -243,8 +281,12 @@ h1{
 .floral_flex img{
     border-radius: 200px 200px 0 0;
     width: 350px;
-    height: auto;
+    height: 450px;
     border:5px solid gold;
+}
+
+.image_banners{
+    display:block;
 }
 
 .slide_container{
@@ -265,12 +307,31 @@ h1{
     width:100%;
     background-color:#c7d3d8;
     justify-items: center;
-    align-content: center;
+    align-content: top;
     position: relative;
 }
 
-#text1, #text3{
+.slide1 h1, .slide2 h1, .slide3 h1, .slide4 h1{
+    padding:15%;
+    padding-bottom:25px;
+    font-size: 4em;
+    text-align: center;
+}
+
+.slide1 p, .slide2 p, .slide3 p, .slide4 p{
+    padding:20%;
+    padding-top:25px;
+    padding-bottom:25px;
+    font-size:2em;
+    text-align: center;
+}
+
+#text1{
     background-color: #b4b9a5;
+}
+
+#text3{
+    background-color: #c7d3d8;
 }
 
 #text2, #text4{
@@ -278,47 +339,56 @@ h1{
 }
 
 /* =========================Footer============================ */
-
+.dot_container{    
+    position:absolute;
+    bottom:10px;
+}
 
 .dot{
-    width:15px;
-    height:15px;
+    width:10px;
+    height:10px;
     background-color: rgb(0, 0, 0);
     border-radius: 50%;
     display:inline-block;
     cursor:pointer;
-    margin:25px 2px;
+    margin:15px 2px;
     bottom: 10%;
 }
 
 .dot:hover, .active{
-    background-color: grey;
+    background-color: #a5a996;
 }
 
-.prev, .next, .prev_patch, .next_patch{
-    /* left:0px; */
+.prev, .next, .prev_patch, .next_patch{    
     top:40%;
     position:absolute;
-    font-size:25px;
+    font-size:40px;
     margin:0 5px;
+    border-radius: 10px;
+    padding:10px;
 }
 
-.prev_patch{
-    left:35%;
-}
-
-.next_patch{
-    right:35%;
+.prev{
+   left:7%; 
 }
 
 .next{
-    right:0px;
+    right:7%;
+}
+
+.prev_patch{
+    left:25%;
+    top:50%;
+}
+
+.next_patch{
+    right:25%;
+    top:50%;
 }
 
 .prev:hover, .next:hover, .prev_patch:hover, .next_patch:hover{
     cursor:pointer;
-    background-color: grey;
-    
+    background-color: rgb(159, 159, 159);
 }
 
 footer{
@@ -326,10 +396,15 @@ footer{
     justify-items: center;
     align-content: center;
     height:200px;
+    border-top:3px solid black;
 }
 
 footer h1,h3{
     margin-bottom:10px;
+}
+
+footer h3{
+    font-family: "Pinyon Script";
 }
 
 .socials img{
@@ -338,3 +413,191 @@ footer h1,h3{
     border-radius:10px;
     margin:5px;
 }
+
+/* ========================================================================== */
+/* ========================================================================== */
+/* =========================== Media Query ================================== */
+/* ========================================================================== */
+/* ========================================================================== */
+@media screen and (width <= 900px){
+
+}
+
+@media screen and (width <= 400px) {
+    nav{
+        height:75px;
+    }
+    nav a{
+        font-size: 1.25em;
+    }
+
+    nav img{
+        height:60px;
+    }
+
+    .hero-image{
+        padding-top:75px;
+    }
+
+    h1{
+        font-size: 2em;
+    }
+
+    .dot{
+        margin:15px 2px;
+    }
+
+    .prev, .next, .prev_patch, .next_patch{       
+        font-size:30px;
+    }
+
+    .text_container .prev, .text_container .next{
+        top:30%;
+        font-size:25px;
+    }
+
+    .prev{
+        left:0; 
+    }
+
+    .next{
+        right:0;
+    }
+
+    /* ====================== index ================================ */
+
+    .services{
+        flex-direction: column;
+        align-items:center;
+    }
+
+    #service_title{
+        margin: 25px 0;
+        font-size: 40px;
+    }
+
+    .sewing, .flowers, .other{
+        width: 200px;
+        height: 250px;
+        margin-bottom: 60px;
+    }
+
+    .sewing img, .flowers img, .other img{
+        width: 200px;
+        height: 250px;
+    }
+
+    .sewing h3, .flowers h3, .other h3{
+        font-size: 24px;
+    }
+
+    .overlay_text{
+        font-size:16px;
+    }
+
+    .about_me_container{
+        flex-direction: column;
+    }
+
+    .about_me_slide img{
+        width:300px;
+        margin-bottom:25px;
+    }
+
+    .about_me_text h1{
+        font-size:2em;
+    }
+
+    .about_me_text{
+        font-size: 14.5px;
+    }
+
+    #purpose_text{
+        font-size:16px;
+    }
+
+    #our_story_text{
+        font-size:11px;
+        font-weight:500;
+    }
+
+    /* ========================= Stitchery ======================================== */
+    #collection_header{
+        font-size:4em;
+    }
+
+    .collections{
+        display:flex;
+        flex-direction: column;
+
+    }
+
+    .cards{
+        height: 450px;
+        margin-bottom: 40px;
+    }
+
+    .stitchery_card_text{
+        bottom:40px;
+        font-size: 14px;
+    }
+
+    #custom_card{
+        height:550px;
+    }
+
+    .stitchery_image{
+        width: 250px;
+    }
+
+    .materials{
+        margin: 10% auto 3%;
+    }
+
+    .materials img{
+        width:250px;
+    }
+
+    .next_patch{
+        right:6%;
+    }
+
+    .prev_patch{
+        left:6%;
+    }
+
+    /* ===================== Pressed Petals ============================== */
+    .latest_creations_container{
+        display:block;
+    }
+
+    .floral_flex{
+        flex-direction: column;
+        align-items: center;
+        margin-bottom: 50px;
+    }
+
+    .floral_flex img{
+        width:250px;
+        height:300px;
+        margin-bottom:30px;
+    }
+
+    .slide1, .slide2, .slide3, .slide4{
+        font-size: 16px;
+    }
+
+    .slide1 h1, .slide2 h1, .slide3 h1, .slide4 h1{
+        font-size:1.5em;
+    }
+
+    .slide1 p, .slide2 p, .slide3 p, .slide4 p{
+        font-size:12px;
+    }
+
+    /* ======================= Footer ================================== */
+    footer h3{
+        font-size: 16px;
+    }
+}
+

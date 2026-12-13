@@ -11,7 +11,7 @@
         <nav>
             <a href="index.html"><div>Home</div></a>
             <a href="stitchery.html"><div>Stitchery</div></a>
-            <img src="images/sewing_logo.jpg" alt="Petal & Pins" style="height:150px">
+            <img src="images/sewing_logo.jpg" alt="Petal & Pins">
             <a href="pressed_flowers.html"><div>Pressed Petals</div></a>
             <a href="other.html"><div>Other</div></a>
         </nav>
@@ -138,13 +138,8 @@
             if (index > slides.length) {slideIndex = 1}
             if (index < 1) {slideIndex = slides.length}
 
-            for(i = 0;i < slides.length; i++) {
-                slides[i].style.display = "none";
-            }
-
-            for(i = 0;i < dots.length; i++) {
-                dots[i].className = dots[i].className.replace(" active", "");
-            }
+            for(i = 0;i < slides.length; i++) {slides[i].style.display = "none";}
+            for(i = 0;i < dots.length; i++) {dots[i].className = dots[i].className.replace(" active", "");}
 
             slides[slideIndex - 1].style.display = "block";
             dots[slideIndex - 1].className += " active";
@@ -153,7 +148,7 @@
     </script>
     <footer>
         <h1>Petal & Pins</h1>
-        <h3>email</h3>
+        <h3>shaygenshurtliff9@gmail.com</h3>
         <div class="socials">
             <img src="images/facebook.png" alt="facebook">
             <img src="images/cropped_insta_icon.png" alt="instagram">
